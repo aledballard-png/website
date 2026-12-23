@@ -105,3 +105,4 @@ footer{padding:28px 0;font-size:16px;color:var(--soft)}footer .w{display:flex;fl
 .says{display:grid;grid-template-columns:1fr 1fr;gap:40px 64px;margin-top:36px}.say{margin:0;border-top:3px solid var(--oak);padding-top:22px}.say blockquote{margin:0;font-size:22px;line-height:1.45;font-weight:500;color:var(--green);text-wrap:pretty}.dark .say blockquote{color:#fff}.say figcaption{margin-top:16px;font-size:16.5px;color:var(--soft)}.dark .say figcaption{color:#c4d3d0}.after{margin-top:80px}
 @media(max-width:820px){.says{grid-template-columns:minmax(0,1fr)}.say blockquote{font-size:20px}.after{margin-top:60px}}
 .why{margin-top:72px;padding-top:64px;border-top:1.5px solid var(--green)}.why .offers{margin-top:40px}@media(max-width:820px){.why{margin-top:48px;padding-top:44px}}
+@media(min-width:1001px){.why .offers{grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 36px}}@media(min-width:600px) and (max-width:1000px){.why .offers{grid-template-columns:1fr 1fr}}
